@@ -1,6 +1,4 @@
-Threat-Scan-Pro
-
-# 🛡️ AI-Powered Threat-Scan-Pro
+# 🛡️ Threat-Scan-Pro
 
 An intelligent, production-ready cybersecurity tool that detects phishing emails and malicious files using machine learning and real-time threat intelligence. Achieves **90% detection accuracy** with **<2 second processing time**.
 
@@ -31,8 +29,8 @@ An intelligent, production-ready cybersecurity tool that detects phishing emails
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Gaurav4149/Threat-Scan-Pro.git
-cd phishing-detection
+git clone https://github.com/Gaurav4149/threat-scan-pro.git
+cd threat-scan-pro
 ```
 
 2. **Create virtual environment** (optional but recommended)
@@ -153,7 +151,7 @@ curl http://localhost:5000/api/stats
 ### Project Structure
 
 ```
-phishing-detection/
+threat-scan-pro/
 ├── src/
 │   ├── api/
 │   │   ├── app.py              # Flask application & API endpoints
@@ -515,9 +513,9 @@ For questions or issues:
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@yourGaurav4149](https://github.com/Gaurav4149)
+- Email:gy41498055@gmail.com
+- LinkedIn:www.linkedin.com/in/gauravyadav20
 
 ---
 
@@ -563,8 +561,8 @@ Processing Speed:      <2 seconds
 ## 📞 Contact & Feedback
 
 Have suggestions or found a bug?
-- GitHub Issues: [Create an issue](https://github.com/yourusername/phishing-detection/issues)
-- Email: gy41498055@gmail.com
+- GitHub Issues: [Create an issue](https://github.com/Gaurav4149/threat-scan-pro/issues)
+- Email:Gaurav4149
 - Twitter: [@yourhandle](https://twitter.com/yourhandle)
 
 ---
