@@ -1,0 +1,32 @@
+2026-01-20 23:17:10,653 - INFO - Monitoring database initialized
+2026-01-20 23:17:37,574 - INFO - Loading dataset...
+2026-01-20 23:17:37,615 - INFO - Training set: 7000 samples
+2026-01-20 23:17:37,615 - INFO - Validation set: 1500 samples
+2026-01-20 23:17:37,615 - INFO - Test set: 1500 samples
+2026-01-20 23:17:37,743 - INFO - Model Architecture:
+2026-01-20 23:17:37,756 - INFO - Training neural network...
+2026-01-20 23:17:40,822 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-20 23:18:30,947 - INFO - Model Performance:
+2026-01-20 23:18:30,947 - INFO -   Accuracy:  1.0000 (100.00%)
+2026-01-20 23:18:30,948 - INFO -   Precision: 1.0000
+2026-01-20 23:18:30,948 - INFO -   Recall:    1.0000
+2026-01-20 23:18:30,948 - INFO -   F1 Score:  1.0000
+2026-01-20 23:18:30,948 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-20 23:18:31,012 - INFO - Model saved to models/nn_model.h5
+2026-01-20 23:18:31,014 - INFO - Training complete!
+2026-01-20 23:40:03,768 - INFO - Monitoring database initialized
+2026-01-20 23:40:10,224 - INFO - Loading dataset...
+2026-01-20 23:40:10,261 - INFO - Training set: 7000 samples
+2026-01-20 23:40:10,261 - INFO - Validation set: 1500 samples
+2026-01-20 23:40:10,262 - INFO - Test set: 1500 samples
+2026-01-20 23:40:10,352 - INFO - Model Architecture:
+2026-01-20 23:40:10,364 - INFO - Training neural network...
+2026-01-20 23:40:13,227 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-20 23:40:54,719 - INFO - Model Performance:
+2026-01-20 23:40:54,719 - INFO -   Accuracy:  1.0000 (100.00%)
+2026-01-20 23:40:54,719 - INFO -   Precision: 1.0000
+2026-01-20 23:40:54,720 - INFO -   Recall:    1.0000
+2026-01-20 23:40:54,720 - INFO -   F1 Score:  1.0000
+2026-01-20 23:40:54,720 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2026-01-20 23:40:54,775 - INFO - Model saved to models/nn_model.h5
+2026-01-20 23:40:54,775 - INFO - Training complete!
